@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=AIModel
+comment0.text=\r\n\ AIModel\ is\ the\ abstract\ parent\ class\ for\ all\ AI\ subscription\ plans.\r\n\ @author\ Raunak\ Sharma\r\n\ @version\ Final\ submission\r\n
+comment1.params=modelName\ price\ parameterCount\ contextWindow
+comment1.target=AIModel(java.lang.String,\ double,\ int,\ int)
+comment10.params=promptText\ outputTokens
+comment10.target=java.lang.String\ usePrompt(java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getModelName()
+comment3.params=
+comment3.target=double\ getPrice()
+comment4.params=
+comment4.target=int\ getParameterCount()
+comment5.params=
+comment5.target=int\ getContextWindow()
+comment6.params=promptText\ outputTokens
+comment6.target=boolean\ calculateTokenUsage(java.lang.String,\ int)
+comment7.params=
+comment7.target=java.lang.String\ display()
+comment8.params=
+comment8.target=java.lang.String\ baseDisplay()
+comment9.params=promptText\ expectedOutputTokens
+comment9.target=int\ calculateTotalToken(java.lang.String,\ int)
+numComments=11
